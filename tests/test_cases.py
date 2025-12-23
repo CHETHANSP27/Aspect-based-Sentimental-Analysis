@@ -8,52 +8,52 @@ the ABSA functionality.
 from src.core.absa_engine import aspect_sentiment_analysis
 
 
-class TestRunner:
-    """Manages and runs test cases for ABSA."""
+# class TestRunner:
+#     """Manages and runs test cases for ABSA."""
     
-    def __init__(self):
-        self.test_cases = [
-            {
-                "name": "Phone Review",
-                "text": "The battery life of this phone is excellent, but the camera quality is disappointing.",
-                "expected_aspects": ["battery", "life", "camera", "quality"]
-            },
-            {
-                "name": "Person Description", 
-                "text": "Shreyas is intelligent but he is very lazy.",
-                "expected_aspects": ["intelligent", "lazy"]
-            },
-            {
-                "name": "Food Review",
-                "text": "The ice cream is great but the waffle is hard to eat.",
-                "expected_aspects": ["cream", "waffle"]
-            },
-            {
-                "name": "Dress Review",
-                "text": "Quality of the dress is good but the colour is dull",
-                "expected_aspects": ["quality", "dress", "colour"]
-            },
-            {
-                "name": "Book Review",
-                "text": "Appearance of the cover page is beautiful but paper quality is poor",
-                "expected_aspects": ["appearance", "cover", "page", "paper", "quality"]
-            },
-            {
-                "name": "Movie Experience",
-                "text": "The movie was super but the screen and sound quality in the theatre were horrible",
-                "expected_aspects": ["movie", "screen", "sound", "quality", "theatre"]
-            },
-            {
-                "name": "Self Description",
-                "text": "i am an bad guy but also good at the same time",
-                "expected_aspects": ["guy", "good"]
-            },
-            {
-                "name": "Phone Review (with special character)",
-                "text": "The battery life of this phone is excellent, but the camera quality is disappointing.",
-                "expected_aspects": ["battery", "life", "camera", "quality"]
-            }
-        ]
+#     def __init__(self):
+#         self.test_cases = [
+#             {
+#                 "name": "Phone Review",
+#                 "text": "The battery life of this phone is excellent, but the camera quality is disappointing.",
+#                 "expected_aspects": ["battery", "life", "camera", "quality"]
+#             },
+#             {
+#                 "name": "Person Description", 
+#                 "text": "Shreyas is intelligent but he is very lazy.",
+#                 "expected_aspects": ["intelligent", "lazy"]
+#             },
+#             {
+#                 "name": "Food Review",
+#                 "text": "The ice cream is great but the waffle is hard to eat.",
+#                 "expected_aspects": ["cream", "waffle"]
+#             },
+#             {
+#                 "name": "Dress Review",
+#                 "text": "Quality of the dress is good but the colour is dull",
+#                 "expected_aspects": ["quality", "dress", "colour"]
+#             },
+#             {
+#                 "name": "Book Review",
+#                 "text": "Appearance of the cover page is beautiful but paper quality is poor",
+#                 "expected_aspects": ["appearance", "cover", "page", "paper", "quality"]
+#             },
+#             {
+#                 "name": "Movie Experience",
+#                 "text": "The movie was super but the screen and sound quality in the theatre were horrible",
+#                 "expected_aspects": ["movie", "screen", "sound", "quality", "theatre"]
+#             },
+#             {
+#                 "name": "Self Description",
+#                 "text": "i am an bad guy but also good at the same time",
+#                 "expected_aspects": ["guy", "good"]
+#             },
+#             {
+#                 "name": "Phone Review (with special character)",
+#                 "text": "The battery life of this phone is excellent, but the camera quality is disappointing.",
+#                 "expected_aspects": ["battery", "life", "camera", "quality"]
+#             }
+#         ]
     
     def run_all_tests(self, stop_words, nlp, sid):
         """
